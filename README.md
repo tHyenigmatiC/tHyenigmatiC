@@ -162,20 +162,20 @@ const kapil = {
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 30 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-Total Time: 11 hrs 25 mins
+Total Time: 8 hrs 9 mins
 
-Markdown         5 hrs 49 mins         ████████████▒░░░░░░░░░░░░   49.46 %
-PHP              1 hr 58 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.70 %
-JavaScript       1 hr 17 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.94 %
-Blade Template   1 hr 3 mins           ██▒░░░░░░░░░░░░░░░░░░░░░░   08.98 %
-JSON             46 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.59 %
-Other            21 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
-PowerShell       18 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.60 %
-TypeScript       10 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.44 %
-XAML             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 %
-CSS              0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 %
+Markdown         4 hrs 14 mins         ████████████▒░░░░░░░░░░░░   49.82 %
+PHP              1 hr 38 mins          █████░░░░░░░░░░░░░░░░░░░░   19.36 %
+JavaScript       1 hr 5 mins           ███▒░░░░░░░░░░░░░░░░░░░░░   12.78 %
+Blade Template   27 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.32 %
+Other            21 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 %
+PowerShell       18 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 %
+JSON             13 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.73 %
+TypeScript       10 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.99 %
+XAML             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 %
+C#               0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
 ```
 
 <!--END_SECTION:waka-->
