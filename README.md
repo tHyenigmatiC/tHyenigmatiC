@@ -162,11 +162,19 @@ const kapil = {
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 07 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-Total Time: 0 secs
+Total Time: 3 hrs 47 mins
 
-No activity tracked
+TypeScript       2 hrs 21 mins         ███████████████▒░░░░░░░░░   61.82 %
+Markdown         34 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   15.16 %
+PHP              19 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 %
+Caddyfile        15 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.77 %
+JSON             14 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.15 %
+JavaScript       2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.07 %
+PowerShell       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 %
+Other            0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
+Blade Template   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
 ```
 
 <!--END_SECTION:waka-->
