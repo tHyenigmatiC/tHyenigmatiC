@@ -162,15 +162,20 @@ const kapil = {
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 December 2026 - To: 25 December 2026
+From: 19 December 2026 - To: 26 December 2026
 
-Total Time: 1 hr 57 mins
+Total Time: 4 hrs 52 mins
 
-Rust         1 hr 2 mins           █████████████░░░░░░░░░░░░   51.57 %
-Markdown     22 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.65 %
-TypeScript   21 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.67 %
-YAML         11 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.24 %
-Other        3 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.87 %
+Rust         1 hr 55 mins          ████████░░░░░░░░░░░░░░░░░   31.66 %
+TypeScript   1 hr 12 mins          █████░░░░░░░░░░░░░░░░░░░░   20.01 %
+Other        1 hr 11 mins          █████░░░░░░░░░░░░░░░░░░░░   19.64 %
+Markdown     46 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.83 %
+Bash         30 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 %
+YAML         17 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.75 %
+CSS          9 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.55 %
+TSConfig     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 %
+SQL          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 %
+HTML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
 ```
 
 <!--END_SECTION:waka-->
