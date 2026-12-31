@@ -251,20 +251,20 @@ const kapil = {
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 December 2026 - To: 29 December 2026
+From: 23 December 2026 - To: 30 December 2026
 
-Total Time: 9 hrs 57 mins
+Total Time: 12 hrs 2 mins
 
-Markdown         2 hrs 42 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.99 %
-Rust             1 hr 55 mins          ████░░░░░░░░░░░░░░░░░░░░░   16.30 %
-Other            1 hr 50 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.64 %
-TypeScript       1 hr 21 mins          ███░░░░░░░░░░░░░░░░░░░░░░   11.57 %
-Bash             1 hr 2 mins           ██▒░░░░░░░░░░░░░░░░░░░░░░   08.77 %
-JavaScript       33 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.75 %
-Blade Template   32 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 %
-Python           27 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 %
-SSH Config       26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 %
-PHP              19 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.73 %
+Markdown         4 hrs 13 mins         ████████░░░░░░░░░░░░░░░░░   32.42 %
+TypeScript       2 hrs 13 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.10 %
+Rust             1 hr 11 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.13 %
+Bash             1 hr 2 mins           ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 %
+Other            1 hr                  ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 %
+JavaScript       33 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 %
+Blade Template   32 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 %
+Python           27 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 %
+SSH Config       26 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 %
+HTML             19 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.54 %
 ```
 
 <!--END_SECTION:waka-->
